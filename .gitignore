@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.work_week1/
+*.mjb
+/simulation_hub/runs/
+/simulation_hub/generated_scene/
+/simulation/training_results/gemini2_open_tabletop_v1_20261114/
+/maintenance/hardware_active_owner.json
+/real_robot/live_recovery_runs/
+/real_robot/blue_platform_trials/
+/real_robot/fast_grasp/jobs/
+/real_robot/observation_sparse/*.json

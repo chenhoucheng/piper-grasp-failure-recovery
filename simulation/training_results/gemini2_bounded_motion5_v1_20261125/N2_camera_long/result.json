@@ -1,0 +1,313 @@
+{
+  "label": "N2_camera_long",
+  "case": "normal",
+  "outcome": "STAGE_CAMERA_GAP_UNKNOWN",
+  "attempts": 1,
+  "duration_s": 27.312,
+  "packets": 272,
+  "input_only": [
+    "wrist_RGB",
+    "wrist_depth",
+    "measured_q6"
+  ],
+  "terminal_unknown_reason": "APPROACH",
+  "events": [
+    {
+      "event": "DESTINATION_FOUND_FROM_WRIST_RGBD",
+      "time_ns": 10010000000,
+      "frame_id": "277f6c64-67cd-4034-b5eb-0d63828330ab",
+      "goal": {
+        "center_xy_m": [
+          0.27947493434710846,
+          0.13027269778256573
+        ],
+        "bounds_xy_m": [
+          [
+            0.2155628738989661,
+            0.07589517543558097
+          ],
+          [
+            0.34338699479525076,
+            0.18465022012955046
+          ]
+        ],
+        "frame_id": "277f6c64-67cd-4034-b5eb-0d63828330ab"
+      }
+    },
+    {
+      "event": "TARGET_FOUND_FROM_WRIST_RGBD",
+      "time_ns": 21110000000,
+      "frame_id": "bc9f82cc-ff2d-4b68-b922-1a46010aaa4e",
+      "attempt": 0,
+      "body": {
+        "center_m": [
+          0.3138311010616599,
+          0.28480611186436355,
+          0.014988864989428127
+        ],
+        "top_z_m": 0.030988864989428128,
+        "height_m": 0.032,
+        "dimensions_xy_m": [
+          0.048,
+          0.036
+        ],
+        "bottom_z_m": -0.001011135010571873,
+        "table_error_m": 1.1135010571873029e-05,
+        "yaw_deg": 9.0,
+        "long_axis_xy": [
+          0.9876883405951378,
+          0.15643446504023087
+        ],
+        "face_size_m": [
+          0.04711927385921083,
+          0.03626091673720633
+        ],
+        "fit_error_m": 0.0009185619624302886,
+        "frame_id": "bc9f82cc-ff2d-4b68-b922-1a46010aaa4e",
+        "score": 0.0009296969730021616,
+        "source": "RGB-D horizontal face plus static cuboid dimension hypotheses and measured q6"
+      }
+    },
+    {
+      "event": "CAMERA_DERIVED_GRASP_PLAN",
+      "time_ns": 21410000000,
+      "frame_id": "d27660b5-8993-47b1-b733-c80b71b5f0cf",
+      "attempt": 0,
+      "plan": {
+        "goals": {
+          "approach": [
+            48.643071900635384,
+            110.95444974870531,
+            -80.02487146968306,
+            -16.534222730815063,
+            49.52736721126341,
+            48.78858705183699
+          ],
+          "grasp": [
+            48.671824802971145,
+            116.97330306357559,
+            -73.19109974291028,
+            -20.93666586429348,
+            37.43726968604775,
+            54.79809043855151
+          ],
+          "lift": [
+            48.67390713371384,
+            110.18315046206347,
+            -81.3592683542696,
+            -16.129288386096643,
+            51.65468520345857,
+            48.1391252197418
+          ]
+        },
+        "full_task_goals_deg": {
+          "approach": [
+            48.643071900635384,
+            110.95444974870531,
+            -80.02487146968306,
+            -16.534222730815063,
+            49.52736721126341,
+            48.78858705183699
+          ],
+          "grasp": [
+            48.671824802971145,
+            116.97330306357559,
+            -73.19109974291028,
+            -20.93666586429348,
+            37.43726968604775,
+            54.79809043855151
+          ],
+          "lift": [
+            48.67390713371384,
+            110.18315046206347,
+            -81.3592683542696,
+            -16.129288386096643,
+            51.65468520345857,
+            48.1391252197418
+          ],
+          "transport_mid": [
+            41.29296549446069,
+            96.47318792130069,
+            -66.31954540855986,
+            -14.09540749072585,
+            48.61354915567828,
+            40.130565625874
+          ],
+          "transport_goal": [
+            29.951500325892656,
+            84.9666473303644,
+            -53.23609098340595,
+            -9.97176635399685,
+            44.93089040288026,
+            26.884108929614886
+          ],
+          "place_hover": [
+            29.95025739159949,
+            92.9281548995378,
+            -43.482107842600115,
+            -15.288565077949835,
+            27.61775403374776,
+            33.401687262929094
+          ],
+          "retreat": [
+            29.952073416698084,
+            84.96824941575704,
+            -53.23630501675197,
+            -9.971417711913059,
+            44.930875090674405,
+            26.884044365736308
+          ]
+        },
+        "rotation": [
+          [
+            -0.92812344529353,
+            -0.15643446504023087,
+            0.3378093078114409
+          ],
+          [
+            -0.1470003124348961,
+            0.9876883405951378,
+            0.053503738154134076
+          ],
+          [
+            -0.3420201433256687,
+            0.0,
+            -0.9396926207859084
+          ]
+        ],
+        "pitch_deg": -20.0,
+        "yaw_sign": -1,
+        "target_from_camera": {
+          "center_m": [
+            0.3138311010616599,
+            0.28480611186436355,
+            0.014988864989428127
+          ],
+          "top_z_m": 0.030988864989428128,
+          "height_m": 0.032,
+          "dimensions_xy_m": [
+            0.048,
+            0.036
+          ],
+          "bottom_z_m": -0.001011135010571873,
+          "table_error_m": 1.1135010571873029e-05,
+          "yaw_deg": 9.0,
+          "long_axis_xy": [
+            0.9876883405951378,
+            0.15643446504023087
+          ],
+          "face_size_m": [
+            0.04711927385921083,
+            0.03626091673720633
+          ],
+          "fit_error_m": 0.0009185619624302886,
+          "frame_id": "bc9f82cc-ff2d-4b68-b922-1a46010aaa4e",
+          "score": 0.0009296969730021616,
+          "source": "RGB-D horizontal face plus static cuboid dimension hypotheses and measured q6"
+        },
+        "initial_ik_seed_deg": [
+          58.460132954117555,
+          98.71895601889076,
+          -73.74107304622068,
+          -34.864542292523055,
+          54.926147505564415,
+          73.10545240380009
+        ],
+        "cost": 328.34763535427345,
+        "wrist_total_deg": 71.27557147812124,
+        "wrist_max_segment_deg": 24.316865351963095,
+        "wrist_approach_change_deg": 24.316865351963095,
+        "larger_wrist_motion_required": false,
+        "scoring": "prefer <=60-degree segments; retain feasible larger motions within unchanged joint limits",
+        "ik_candidates": 4,
+        "small_wrist_candidates": 2
+      },
+      "planning_round": 0
+    },
+    {
+      "event": "STAGE_CAMERA_GAP_STARTED",
+      "time_ns": 21910000000,
+      "frame_id": "5025ab28-12d4-44f7-896b-b94d8e7e4c91",
+      "hold_id": 0,
+      "mode": "APPROACH",
+      "hold_start_ns": 22212000000,
+      "hold_joint_feedback": {
+        "sample_id": "c3fc1a67-3479-40df-8751-1164d97e947a",
+        "time_ns": 22202000000,
+        "q_deg": [
+          57.31821948221644,
+          100.13557723273692,
+          -74.47941999554402,
+          -33.15805192400614,
+          54.589311728195206,
+          71.9327447568547
+        ],
+        "hold_id": 0
+      },
+      "commanded_gripper_m": 0.035,
+      "reference": null,
+      "reason": "camera availability uncertainty; no grasp or placement outcome inferred"
+    },
+    {
+      "event": "STAGE_CAMERA_GAP_DECISION",
+      "time_ns": 21910000000,
+      "frame_id": "5025ab28-12d4-44f7-896b-b94d8e7e4c91",
+      "hold_id": 0,
+      "mode": "APPROACH",
+      "state": "STAGE_CAMERA_GAP_UNKNOWN",
+      "samples": [],
+      "trigger": {
+        "frame_id": "5025ab28-12d4-44f7-896b-b94d8e7e4c91",
+        "session_id": "7bc40a33-be8c-4b16-8cfa-9408323b3ece",
+        "sequence": 219,
+        "time_ns": 21910000000,
+        "q_deg": [
+          57.791471064149604,
+          99.54862105796579,
+          -74.17732214340526,
+          -34.00582313700966,
+          54.75329843505497,
+          72.58210145391654
+        ],
+        "rgb_pixels": 4456,
+        "fingers": {
+          "valid": true,
+          "status": "RGB_FINGERS_VISIBLE",
+          "anchors_x_px": [
+            272.45,
+            522.15
+          ],
+          "gap_px": 249.7,
+          "centre_px": [
+            397.29999999999995,
+            329.40000000000003
+          ],
+          "grey_pixels": [
+            7598,
+            11002
+          ]
+        },
+        "scene_rgb_contrast": 72.09884256992544,
+        "scene_depth_fraction": 0.8091276041666666,
+        "target_valid_depth_pixels": 4456,
+        "usable": true,
+        "uv": [
+          337.0,
+          235.0
+        ],
+        "relative_position": [
+          -0.24148978774529417,
+          -0.3780536643972769
+        ],
+        "relative_scale": 0.26733390898323806,
+        "aspect": 0.8275862068965517
+      },
+      "reference": null,
+      "body": null,
+      "hold_start_ns": 22212000000,
+      "decision_time_ns": 27212000000,
+      "budget_ns": 5000000000,
+      "commanded_gripper_m": 0.035
+    }
+  ]
+}

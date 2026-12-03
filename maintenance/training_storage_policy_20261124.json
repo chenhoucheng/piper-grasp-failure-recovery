@@ -1,0 +1,6 @@
+{
+  "hard_limit_bytes": 150000000000,
+  "operating_limit_bytes": 145000000000,
+  "reserve_within_hard_limit_bytes": 5000000000,
+  "minimum_partition_free_after_run_bytes": 5000000000
+}

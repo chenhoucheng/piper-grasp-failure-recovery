@@ -1,0 +1,1434 @@
+{
+  "label": "N2_occlusion_persistent",
+  "case": "normal",
+  "outcome": "TRANSPORT_STATE_UNKNOWN",
+  "attempts": 1,
+  "duration_s": 50.356,
+  "packets": 503,
+  "input_only": [
+    "wrist_RGB",
+    "wrist_depth",
+    "measured_q6"
+  ],
+  "terminal_unknown_reason": null,
+  "events": [
+    {
+      "event": "DESTINATION_FOUND_FROM_WRIST_RGBD",
+      "time_ns": 10010000000,
+      "frame_id": "7f4d8a9b-e06d-4884-964f-20cc4d014c91",
+      "goal": {
+        "center_xy_m": [
+          0.27947493434710846,
+          0.13027269778256573
+        ],
+        "bounds_xy_m": [
+          [
+            0.2155628738989661,
+            0.07589517543558097
+          ],
+          [
+            0.34338699479525076,
+            0.18465022012955046
+          ]
+        ],
+        "frame_id": "7f4d8a9b-e06d-4884-964f-20cc4d014c91"
+      }
+    },
+    {
+      "event": "TARGET_FOUND_FROM_WRIST_RGBD",
+      "time_ns": 21110000000,
+      "frame_id": "1fe34853-cac8-4c2f-a60c-61393fcca027",
+      "attempt": 0,
+      "body": {
+        "center_m": [
+          0.3138311010616599,
+          0.28480611186436355,
+          0.014988864989428127
+        ],
+        "top_z_m": 0.030988864989428128,
+        "height_m": 0.032,
+        "dimensions_xy_m": [
+          0.048,
+          0.036
+        ],
+        "bottom_z_m": -0.001011135010571873,
+        "table_error_m": 1.1135010571873029e-05,
+        "yaw_deg": 9.0,
+        "long_axis_xy": [
+          0.9876883405951378,
+          0.15643446504023087
+        ],
+        "face_size_m": [
+          0.04711927385921083,
+          0.03626091673720633
+        ],
+        "fit_error_m": 0.0009185619624302886,
+        "frame_id": "1fe34853-cac8-4c2f-a60c-61393fcca027",
+        "score": 0.0009296969730021616,
+        "source": "RGB-D horizontal face plus static cuboid dimension hypotheses and measured q6"
+      }
+    },
+    {
+      "event": "CAMERA_DERIVED_GRASP_PLAN",
+      "time_ns": 21510000000,
+      "frame_id": "4bf149d0-0916-451b-801c-b5f2f9d89443",
+      "attempt": 0,
+      "plan": {
+        "goals": {
+          "approach": [
+            48.643072544774235,
+            110.95445094151542,
+            -80.02487370595831,
+            -16.534224411044317,
+            49.52737027300961,
+            48.78858826768241
+          ],
+          "grasp": [
+            48.671824800946226,
+            116.9733029716072,
+            -73.1910996196615,
+            -20.93666570618992,
+            37.43726965073889,
+            54.79809028710684
+          ],
+          "lift": [
+            48.67390713371227,
+            110.18315045903292,
+            -81.3592683509617,
+            -16.129288385008543,
+            51.654685203291685,
+            48.13912521929122
+          ]
+        },
+        "full_task_goals_deg": {
+          "approach": [
+            48.643072544774235,
+            110.95445094151542,
+            -80.02487370595831,
+            -16.534224411044317,
+            49.52737027300961,
+            48.78858826768241
+          ],
+          "grasp": [
+            48.671824800946226,
+            116.9733029716072,
+            -73.1910996196615,
+            -20.93666570618992,
+            37.43726965073889,
+            54.79809028710684
+          ],
+          "lift": [
+            48.67390713371227,
+            110.18315045903292,
+            -81.3592683509617,
+            -16.129288385008543,
+            51.654685203291685,
+            48.13912521929122
+          ],
+          "transport_mid": [
+            41.292965494454016,
+            96.4731879213006,
+            -66.31954540855602,
+            -14.09540749073056,
+            48.61354915567429,
+            40.130565625871824
+          ],
+          "transport_goal": [
+            29.95150032590148,
+            84.96664733037649,
+            -53.23609098340562,
+            -9.971766354002062,
+            44.93089040287506,
+            26.884108929623594
+          ],
+          "place_hover": [
+            29.950257391595265,
+            92.9281548995396,
+            -43.48210784259677,
+            -15.288565077959797,
+            27.617754033734236,
+            33.401687262955065
+          ],
+          "retreat": [
+            29.952073416696987,
+            84.96824941574631,
+            -53.23630501673075,
+            -9.97141771191223,
+            44.93087509066329,
+            26.88404436573725
+          ]
+        },
+        "rotation": [
+          [
+            -0.92812344529353,
+            -0.15643446504023087,
+            0.3378093078114409
+          ],
+          [
+            -0.1470003124348961,
+            0.9876883405951378,
+            0.053503738154134076
+          ],
+          [
+            -0.3420201433256687,
+            0.0,
+            -0.9396926207859084
+          ]
+        ],
+        "pitch_deg": -20.0,
+        "yaw_sign": -1,
+        "target_from_camera": {
+          "center_m": [
+            0.3138311010616599,
+            0.28480611186436355,
+            0.014988864989428127
+          ],
+          "top_z_m": 0.030988864989428128,
+          "height_m": 0.032,
+          "dimensions_xy_m": [
+            0.048,
+            0.036
+          ],
+          "bottom_z_m": -0.001011135010571873,
+          "table_error_m": 1.1135010571873029e-05,
+          "yaw_deg": 9.0,
+          "long_axis_xy": [
+            0.9876883405951378,
+            0.15643446504023087
+          ],
+          "face_size_m": [
+            0.04711927385921083,
+            0.03626091673720633
+          ],
+          "fit_error_m": 0.0009185619624302886,
+          "frame_id": "1fe34853-cac8-4c2f-a60c-61393fcca027",
+          "score": 0.0009296969730021616,
+          "source": "RGB-D horizontal face plus static cuboid dimension hypotheses and measured q6"
+        },
+        "initial_ik_seed_deg": [
+          58.46011461604229,
+          98.71893767758816,
+          -73.74105314923348,
+          -34.86452326405996,
+          54.926173566097454,
+          73.10541182830417
+        ],
+        "cost": 328.34734509070705,
+        "wrist_total_deg": 71.27552816807872,
+        "wrist_max_segment_deg": 24.316823560621764,
+        "wrist_approach_change_deg": 24.316823560621764,
+        "larger_wrist_motion_required": false,
+        "scoring": "prefer <=60-degree segments; retain feasible larger motions within unchanged joint limits",
+        "ik_candidates": 4,
+        "small_wrist_candidates": 2
+      },
+      "planning_round": 0
+    },
+    {
+      "event": "PRELIFT_RGB_CANDIDATE_REFERENCE",
+      "time_ns": 36910000000,
+      "frame_id": "de9698e5-2a6a-4ea7-a6d2-718742176105",
+      "reference": {
+        "relative_position": [
+          -0.013283428739175046,
+          -0.26067811536767976
+        ],
+        "relative_scale": 0.9044206536871627,
+        "gap_px": 170.32499999999993,
+        "aspect": 1.0592105263157894,
+        "source_frame_ids": [
+          "0791c468-91d3-4538-9d89-56b58745c224",
+          "e91612a1-a287-42ef-813e-cb8eb4d781ce",
+          "de9698e5-2a6a-4ea7-a6d2-718742176105"
+        ]
+      },
+      "holding_confirmed": false,
+      "purpose": "limited lift test only"
+    },
+    {
+      "event": "PRELIFT_RGB_BASELINE",
+      "time_ns": 36910000000,
+      "frame_id": "de9698e5-2a6a-4ea7-a6d2-718742176105",
+      "features": {
+        "visible": true,
+        "pixels": 23782,
+        "uv": [
+          414.0,
+          285.0
+        ],
+        "bbox": [
+          334,
+          208,
+          494,
+          359
+        ]
+      }
+    },
+    {
+      "event": "LIFT_VISUAL_CHECK",
+      "time_ns": 43310000000,
+      "frame_id": "78365c4b-7673-4647-8807-3f46e83bc30e",
+      "attempt": 0,
+      "table_observations": 0,
+      "stable_rgb": 5,
+      "samples": [
+        {
+          "feature": {
+            "visible": true,
+            "pixels": 23481,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "bbox": [
+              336,
+              208,
+              495,
+              359
+            ]
+          },
+          "shift": 1.0,
+          "surface": null,
+          "hand_signature": {
+            "frame_id": "b2f330d2-ecd3-4ee7-bcd5-59b3400ed70e",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 425,
+            "time_ns": 42510000000,
+            "q_deg": [
+              48.67311798451571,
+              110.16524759517955,
+              -81.38028467697762,
+              -16.102004636395566,
+              51.67658383031791,
+              48.09522292272906
+            ],
+            "rgb_pixels": 23481,
+            "fingers": {
+              "valid": true,
+              "status": "RGB_FINGERS_VISIBLE",
+              "anchors_x_px": [
+                332.45,
+                499.45
+              ],
+              "gap_px": 167.0,
+              "centre_px": [
+                415.95,
+                329.40000000000003
+              ],
+              "grey_pixels": [
+                4997,
+                7686
+              ]
+            },
+            "scene_rgb_contrast": 63.73036893907737,
+            "scene_depth_fraction": 0.828046875,
+            "target_valid_depth_pixels": 0,
+            "usable": true,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "relative_position": [
+              -0.011676646706586758,
+              -0.2718562874251499
+            ],
+            "relative_scale": 0.9175755297572791,
+            "aspect": 1.0526315789473684
+          }
+        },
+        {
+          "feature": {
+            "visible": true,
+            "pixels": 23474,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "bbox": [
+              336,
+              208,
+              495,
+              359
+            ]
+          },
+          "shift": 1.0,
+          "surface": null,
+          "hand_signature": {
+            "frame_id": "e701307c-87e0-438b-a820-2bca4b828613",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 427,
+            "time_ns": 42710000000,
+            "q_deg": [
+              48.67318293574353,
+              110.16666836904712,
+              -81.37855816281264,
+              -16.104149947248377,
+              51.704093032285265,
+              48.09628171658585
+            ],
+            "rgb_pixels": 23474,
+            "fingers": {
+              "valid": true,
+              "status": "RGB_FINGERS_VISIBLE",
+              "anchors_x_px": [
+                332.45,
+                499.45
+              ],
+              "gap_px": 167.0,
+              "centre_px": [
+                415.95,
+                329.40000000000003
+              ],
+              "grey_pixels": [
+                4997,
+                7690
+              ]
+            },
+            "scene_rgb_contrast": 63.59229228601188,
+            "scene_depth_fraction": 0.8285243055555556,
+            "target_valid_depth_pixels": 0,
+            "usable": true,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "relative_position": [
+              -0.011676646706586758,
+              -0.2718562874251499
+            ],
+            "relative_scale": 0.9174387487965587,
+            "aspect": 1.0526315789473684
+          }
+        },
+        {
+          "feature": {
+            "visible": true,
+            "pixels": 23468,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "bbox": [
+              336,
+              208,
+              495,
+              359
+            ]
+          },
+          "shift": 1.0,
+          "surface": null,
+          "hand_signature": {
+            "frame_id": "ab85a631-2565-4da2-8cf6-6fb912c14185",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 429,
+            "time_ns": 42910000000,
+            "q_deg": [
+              48.673259933329646,
+              110.1679641965332,
+              -81.37702161939839,
+              -16.10612769648141,
+              51.71023096056842,
+              48.09906426886809
+            ],
+            "rgb_pixels": 23468,
+            "fingers": {
+              "valid": true,
+              "status": "RGB_FINGERS_VISIBLE",
+              "anchors_x_px": [
+                332.45,
+                499.45
+              ],
+              "gap_px": 167.0,
+              "centre_px": [
+                415.95,
+                329.40000000000003
+              ],
+              "grey_pixels": [
+                4997,
+                7694
+              ]
+            },
+            "scene_rgb_contrast": 63.52704117651812,
+            "scene_depth_fraction": 0.8286762152777778,
+            "target_valid_depth_pixels": 0,
+            "usable": true,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "relative_position": [
+              -0.011676646706586758,
+              -0.2718562874251499
+            ],
+            "relative_scale": 0.9173214917401042,
+            "aspect": 1.0526315789473684
+          }
+        },
+        {
+          "feature": {
+            "visible": true,
+            "pixels": 23458,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "bbox": [
+              336,
+              208,
+              495,
+              359
+            ]
+          },
+          "shift": 1.0,
+          "surface": null,
+          "hand_signature": {
+            "frame_id": "371634bd-a02c-4686-b8cc-36b3af76adbe",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 431,
+            "time_ns": 43110000000,
+            "q_deg": [
+              48.673320087761965,
+              110.169169454445,
+              -81.37559164715324,
+              -16.10795164512672,
+              51.70918829991073,
+              48.10214699803309
+            ],
+            "rgb_pixels": 23458,
+            "fingers": {
+              "valid": true,
+              "status": "RGB_FINGERS_VISIBLE",
+              "anchors_x_px": [
+                332.45,
+                499.4
+              ],
+              "gap_px": 166.95,
+              "centre_px": [
+                415.92499999999995,
+                329.40000000000003
+              ],
+              "grey_pixels": [
+                4999,
+                7702
+              ]
+            },
+            "scene_rgb_contrast": 63.502182267686464,
+            "scene_depth_fraction": 0.8287152777777778,
+            "target_valid_depth_pixels": 0,
+            "usable": true,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "relative_position": [
+              -0.011530398322850882,
+              -0.2719377058999703
+            ],
+            "relative_scale": 0.9174007008664623,
+            "aspect": 1.0526315789473684
+          }
+        },
+        {
+          "feature": {
+            "visible": true,
+            "pixels": 23451,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "bbox": [
+              336,
+              208,
+              495,
+              359
+            ]
+          },
+          "shift": 1.0,
+          "surface": null,
+          "hand_signature": {
+            "frame_id": "78365c4b-7673-4647-8807-3f46e83bc30e",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 433,
+            "time_ns": 43310000000,
+            "q_deg": [
+              48.67337015154393,
+              110.17028397108281,
+              -81.37426206465337,
+              -16.10963254176147,
+              51.70590047352169,
+              48.10513014544057
+            ],
+            "rgb_pixels": 23451,
+            "fingers": {
+              "valid": true,
+              "status": "RGB_FINGERS_VISIBLE",
+              "anchors_x_px": [
+                332.45,
+                499.35
+              ],
+              "gap_px": 166.90000000000003,
+              "centre_px": [
+                415.9,
+                329.40000000000003
+              ],
+              "grey_pixels": [
+                4999,
+                7710
+              ]
+            },
+            "scene_rgb_contrast": 63.50268476328311,
+            "scene_depth_fraction": 0.8287326388888889,
+            "target_valid_depth_pixels": 0,
+            "usable": true,
+            "uv": [
+              414.0,
+              284.0
+            ],
+            "relative_position": [
+              -0.011384062312761994,
+              -0.27201917315757956
+            ],
+            "relative_scale": 0.9175386063035899,
+            "aspect": 1.0526315789473684
+          }
+        }
+      ]
+    },
+    {
+      "event": "HOLDING_FROM_RGB_AND_Q_LIFT",
+      "time_ns": 43310000000,
+      "frame_id": "78365c4b-7673-4647-8807-3f46e83bc30e",
+      "attempt": 0,
+      "hand_reference": {
+        "relative_position": [
+          -0.011530398322850882,
+          -0.2719377058999703
+        ],
+        "relative_scale": 0.9174007008664623,
+        "gap_px": 166.95,
+        "aspect": 1.0526315789473684,
+        "source_frame_ids": [
+          "ab85a631-2565-4da2-8cf6-6fb912c14185",
+          "371634bd-a02c-4686-b8cc-36b3af76adbe",
+          "78365c4b-7673-4647-8807-3f46e83bc30e"
+        ]
+      }
+    },
+    {
+      "event": "TRANSPORT_OBSERVATION_PAUSE_REQUESTED",
+      "time_ns": 45310000000,
+      "frame_id": "c5916f25-1b64-4047-9f91-4a552a7ee5b4",
+      "signature": {
+        "frame_id": "c5916f25-1b64-4047-9f91-4a552a7ee5b4",
+        "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+        "sequence": 453,
+        "time_ns": 45310000000,
+        "q_deg": [
+          47.10616282523132,
+          107.36571148858825,
+          -78.15494196108003,
+          -15.678919785254553,
+          51.34893857363183,
+          47.29020761391773
+        ],
+        "rgb_pixels": 0,
+        "fingers": {
+          "valid": false,
+          "status": "UNKNOWN_FINGER_REFERENCE",
+          "grey_pixels": []
+        },
+        "scene_rgb_contrast": 0.0,
+        "scene_depth_fraction": 0.0,
+        "target_valid_depth_pixels": 0,
+        "usable": false
+      },
+      "details": {
+        "reason": "INSUFFICIENT_RGB_RELATION"
+      },
+      "reason": "three consecutive insufficient or changed RGB relations; loss not yet confirmed"
+    },
+    {
+      "event": "TRANSPORT_REOBSERVATION_STARTED",
+      "time_ns": 45410000000,
+      "frame_id": "c4415cea-59b7-4817-812f-149d36420ee4",
+      "trigger": {
+        "frame_id": "c5916f25-1b64-4047-9f91-4a552a7ee5b4",
+        "time_ns": 45310000000,
+        "sequence": 453,
+        "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e"
+      }
+    },
+    {
+      "event": "TRANSPORT_REOBSERVATION_DECISION",
+      "time_ns": 50110000000,
+      "frame_id": "e7072487-23ba-4957-a7dd-8f16e779738b",
+      "state": "UNKNOWN",
+      "samples": [
+        {
+          "signature": {
+            "frame_id": "9088d764-eca8-45c0-bbb3-326658268e89",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 455,
+            "time_ns": 45510000000,
+            "q_deg": [
+              47.03639327150821,
+              107.25976485810116,
+              -78.02994943540297,
+              -15.652881929597207,
+              51.32236316925443,
+              47.221739503213065
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "fab53d6e-ba0b-46bd-9006-66e7b7a8e525",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 457,
+            "time_ns": 45710000000,
+            "q_deg": [
+              47.04183867560166,
+              107.26790808352995,
+              -78.038252356566,
+              -15.653232091571432,
+              51.31068497173531,
+              47.218780903287694
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "b9202495-b6dc-4657-acd6-80c0bf030a30",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 459,
+            "time_ns": 45910000000,
+            "q_deg": [
+              47.04433201212043,
+              107.27082414202506,
+              -78.04310710634502,
+              -15.654507477010142,
+              51.308553268562875,
+              47.22057043403979
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "a3e7e2ba-0701-4bc5-8caf-cff5b066a5c8",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 461,
+            "time_ns": 46110000000,
+            "q_deg": [
+              47.04641050641617,
+              107.27312884768742,
+              -78.04669880434956,
+              -15.655682888793063,
+              51.30957847429102,
+              47.22353610118346
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "f32e2a18-26eb-4fe8-9839-17365777b36b",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 463,
+            "time_ns": 46310000000,
+            "q_deg": [
+              47.04830552060329,
+              107.27521178141772,
+              -78.04974273710275,
+              -15.656764056494698,
+              51.31154829936315,
+              47.22665015680609
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "5c014014-15b9-40ba-938d-0eef7c092d97",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 465,
+            "time_ns": 46510000000,
+            "q_deg": [
+              47.05004815186075,
+              107.27712278173223,
+              -78.05246380619329,
+              -15.657759954213521,
+              51.31371035668902,
+              47.22962455665252
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "e9e16f24-fa85-4428-bad4-1b383a28d6dc",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 467,
+            "time_ns": 46710000000,
+            "q_deg": [
+              47.05165155305019,
+              107.27887986121243,
+              -78.05494020996696,
+              -15.658677412266051,
+              51.31581576079557,
+              47.23238875261477
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "6b09cf00-3a75-47f4-b5af-41ac63e59427",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 469,
+            "time_ns": 46910000000,
+            "q_deg": [
+              47.053126769302196,
+              107.2804961913893,
+              -78.05720677082856,
+              -15.659522602534294,
+              51.31778859916271,
+              47.23493561703937
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "39e0ea4e-41f5-4aeb-9852-cd68f0fb4574",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 471,
+            "time_ns": 47110000000,
+            "q_deg": [
+              47.054483986885145,
+              107.28198325086242,
+              -78.05928491786798,
+              -15.660301212966946,
+              51.31961194894741,
+              47.237275766363005
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "75ffcda3-aca7-40fe-a096-d5bccc94c22d",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 473,
+            "time_ns": 47310000000,
+            "q_deg": [
+              47.05573262022323,
+              107.2833514378398,
+              -78.06119133693308,
+              -15.661018487088462,
+              51.321288550275845,
+              47.23942405610679
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "c22a300f-f34c-428c-887b-f5eca5e6e3b6",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 475,
+            "time_ns": 47510000000,
+            "q_deg": [
+              47.05688134819433,
+              107.28461027263998,
+              -78.06294050255897,
+              -15.661679256473025,
+              51.32282725165434,
+              47.24139564301604
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "6fd30ed9-55f9-4e99-a48f-84934c6e0f16",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 477,
+            "time_ns": 47710000000,
+            "q_deg": [
+              47.057938161521534,
+              107.28576850069948,
+              -78.06454546357506,
+              -15.662287972333589,
+              51.32423836720992,
+              47.24320489028292
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "783ba58f-e6a0-4866-8bcc-04eeae9412af",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 479,
+            "time_ns": 47910000000,
+            "q_deg": [
+              47.05891041370567,
+              107.28683416427174,
+              -78.06601812929158,
+              -15.662848735273867,
+              51.325532118358225,
+              47.24486511373034
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "a603bd56-484c-4234-98e9-3f24253938fd",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 481,
+            "time_ns": 48110000000,
+            "q_deg": [
+              47.059804870589936,
+              107.28781466157274,
+              -78.06736941008813,
+              -15.66336532286767,
+              51.326718141903996,
+              47.24638857281579
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "b526f3bb-fa18-4753-ac6e-ec83fb569d60",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 483,
+            "time_ns": 48310000000,
+            "q_deg": [
+              47.060627756895144,
+              107.2887167991584,
+              -78.06860931248731,
+              -15.66384121510175,
+              51.32780536476032,
+              47.24778652919298
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "1dcd6bb3-1638-45f7-9333-be36a74078c0",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 485,
+            "time_ns": 48510000000,
+            "q_deg": [
+              47.06138479935311,
+              107.2895468394844,
+              -78.06974701706454,
+              -15.66427961782052,
+              51.32880200245725,
+              47.24906932040307
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "b25541f7-d114-4dd7-a427-ba8dd5ab753f",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 487,
+            "time_ns": 48710000000,
+            "q_deg": [
+              47.06208126649577,
+              107.29031054448085,
+              -78.07079094741539,
+              -15.664683484323744,
+              51.32971559726348,
+              47.25024643345623
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "ab190e6e-87a7-40ed-be2b-e0f8084e0165",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 489,
+            "time_ns": 48910000000,
+            "q_deg": [
+              47.06272200529913,
+              107.29101321557471,
+              -78.07174883276826,
+              -15.665055535260777,
+              51.330553066908664,
+              47.25132657413672
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "dfa9712d-3e3e-4336-bab1-908137535843",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 491,
+            "time_ns": 49110000000,
+            "q_deg": [
+              47.06331147490861,
+              107.29165973050735,
+              -78.07262776527331,
+              -15.665398276958886,
+              51.33132075404725,
+              47.25231773113256
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "d266fcf4-3797-4ef4-b515-e50d87ba6feb",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 493,
+            "time_ns": 49310000000,
+            "q_deg": [
+              47.0638537776678,
+              107.2922545771954,
+              -78.07343425251865,
+              -15.665714018306492,
+              51.33202447328092,
+              47.25322723504186
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "07a32606-f912-439c-963e-1400ad538f77",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 495,
+            "time_ns": 49510000000,
+            "q_deg": [
+              47.06435268766884,
+              107.29280188488528,
+              -78.07417426571625,
+              -15.666004886306133,
+              51.332669554848,
+              47.254061812566235
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "f3dbc5e0-ea7b-416f-8ee2-ad628fa154b8",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 497,
+            "time_ns": 49710000000,
+            "q_deg": [
+              47.06481167701698,
+              107.29330545281904,
+              -78.07485328391014,
+              -15.666272840403433,
+              51.33326088487395,
+              47.25482763625543
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "f5ddffcc-52fc-458f-9893-2a6f428c2f7c",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 499,
+            "time_ns": 49910000000,
+            "q_deg": [
+              47.0652339399938,
+              107.29376877660827,
+              -78.07547633454155,
+              -15.666519685685664,
+              51.33380294234557,
+              47.255530370155235
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        },
+        {
+          "signature": {
+            "frame_id": "e7072487-23ba-4957-a7dd-8f16e779738b",
+            "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e",
+            "sequence": 501,
+            "time_ns": 50110000000,
+            "q_deg": [
+              47.06562241528848,
+              107.29419507249945,
+              -78.07604803067375,
+              -15.666747085042127,
+              51.334299833022634,
+              47.25617521170012
+            ],
+            "rgb_pixels": 0,
+            "fingers": {
+              "valid": false,
+              "status": "UNKNOWN_FINGER_REFERENCE",
+              "grey_pixels": []
+            },
+            "scene_rgb_contrast": 0.0,
+            "scene_depth_fraction": 0.0,
+            "target_valid_depth_pixels": 0,
+            "usable": false
+          },
+          "fresh": true,
+          "stable": false,
+          "details": {
+            "reason": "INSUFFICIENT_RGB_RELATION"
+          }
+        }
+      ],
+      "reference": {
+        "relative_position": [
+          -0.011530398322850882,
+          -0.2719377058999703
+        ],
+        "relative_scale": 0.9174007008664623,
+        "gap_px": 166.95,
+        "aspect": 1.0526315789473684,
+        "source_frame_ids": [
+          "ab85a631-2565-4da2-8cf6-6fb912c14185",
+          "371634bd-a02c-4686-b8cc-36b3af76adbe",
+          "78365c4b-7673-4647-8807-3f46e83bc30e"
+        ]
+      },
+      "trigger": {
+        "frame_id": "c5916f25-1b64-4047-9f91-4a552a7ee5b4",
+        "time_ns": 45310000000,
+        "sequence": 453,
+        "session_id": "b8879f3c-a986-4eee-a23f-11f5e647fb6e"
+      }
+    }
+  ]
+}

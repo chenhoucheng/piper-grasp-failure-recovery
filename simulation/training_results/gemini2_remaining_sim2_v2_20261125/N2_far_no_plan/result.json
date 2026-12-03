@@ -1,0 +1,106 @@
+{
+  "label": "N2_far_no_plan",
+  "case": "normal",
+  "outcome": "NO_CAMERA_DERIVED_GRASP_IK",
+  "attempts": 1,
+  "duration_s": 21.766000000000002,
+  "packets": 217,
+  "input_only": [
+    "wrist_RGB",
+    "wrist_depth",
+    "measured_q6"
+  ],
+  "terminal_unknown_reason": null,
+  "events": [
+    {
+      "event": "DESTINATION_FOUND_FROM_WRIST_RGBD",
+      "time_ns": 10010000000,
+      "frame_id": "9906ccc6-2bb7-434e-93d3-760ce7057a3d",
+      "goal": {
+        "center_xy_m": [
+          0.27947493434710846,
+          0.13027269778256573
+        ],
+        "bounds_xy_m": [
+          [
+            0.2155628738989661,
+            0.07589517543558097
+          ],
+          [
+            0.34338699479525076,
+            0.18465022012955046
+          ]
+        ],
+        "frame_id": "9906ccc6-2bb7-434e-93d3-760ce7057a3d"
+      }
+    },
+    {
+      "event": "TARGET_FOUND_FROM_WRIST_RGBD",
+      "time_ns": 21410000000,
+      "frame_id": "65b71a48-b196-4d09-afee-d4ed2c0735e8",
+      "attempt": 0,
+      "body": {
+        "center_m": [
+          0.6490754598877929,
+          0.3995742849986222,
+          0.014992322950799483
+        ],
+        "top_z_m": 0.030992322950799484,
+        "height_m": 0.032,
+        "dimensions_xy_m": [
+          0.048,
+          0.036
+        ],
+        "bottom_z_m": -0.0010076770492005171,
+        "table_error_m": 7.677049200517129e-06,
+        "yaw_deg": 20.0,
+        "long_axis_xy": [
+          0.9396926207859084,
+          0.3420201433256687
+        ],
+        "face_size_m": [
+          0.04725765951356031,
+          0.036288967297303215
+        ],
+        "fit_error_m": 0.0007965999602800889,
+        "frame_id": "65b71a48-b196-4d09-afee-d4ed2c0735e8",
+        "score": 0.000804277009480606,
+        "source": "RGB-D horizontal face plus static cuboid dimension hypotheses and measured q6"
+      }
+    },
+    {
+      "event": "NO_REACHABLE_COMPLETE_PLAN",
+      "time_ns": 21410000000,
+      "frame_id": "65b71a48-b196-4d09-afee-d4ed2c0735e8",
+      "attempt": 0,
+      "body": {
+        "center_m": [
+          0.6490754598877929,
+          0.3995742849986222,
+          0.014992322950799483
+        ],
+        "top_z_m": 0.030992322950799484,
+        "height_m": 0.032,
+        "dimensions_xy_m": [
+          0.048,
+          0.036
+        ],
+        "bottom_z_m": -0.0010076770492005171,
+        "table_error_m": 7.677049200517129e-06,
+        "yaw_deg": 20.0,
+        "long_axis_xy": [
+          0.9396926207859084,
+          0.3420201433256687
+        ],
+        "face_size_m": [
+          0.04725765951356031,
+          0.036288967297303215
+        ],
+        "fit_error_m": 0.0007965999602800889,
+        "frame_id": "65b71a48-b196-4d09-afee-d4ed2c0735e8",
+        "score": 0.000804277009480606,
+        "source": "RGB-D horizontal face plus static cuboid dimension hypotheses and measured q6"
+      }
+    }
+  ]
+}
